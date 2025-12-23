@@ -1,0 +1,139 @@
+/* ---------- PAGE BACKGROUND ---------- */
+.login-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, #1c1c1c, #000),
+    radial-gradient(circle at bottom right, #111, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  font-family: "Poppins", system-ui, sans-serif;
+}
+
+/* ---------- GLOW ELEMENTS ---------- */
+.glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(
+    circle,
+    rgba(241, 196, 15, 0.35),
+    transparent 70%
+  );
+  filter: blur(40px);
+  z-index: 0;
+}
+
+.glow-top {
+  top: -80px;
+  left: -80px;
+}
+
+.glow-bottom {
+  bottom: -80px;
+  right: -80px;
+}
+
+/* ---------- GLASS CARD ---------- */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 18px;
+  z-index: 1;
+}
+
+.glass {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.04)
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow:
+    0 25px 40px rgba(0, 0, 0, 0.6),
+    inset 0 1px 1px rgba(255, 255, 255, 0.15);
+}
+
+/* ---------- TITLES ---------- */
+.login-title {
+  background: linear-gradient(90deg, #f1c40f, #ffd84d, #d4ac0d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #cfcfcf;
+  opacity: 0.9;
+}
+
+/* ---------- FORM ---------- */
+.label {
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border-radius: 10px;
+}
+
+.glass-input::placeholder {
+  color: #aaa;
+}
+
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #f1c40f;
+  box-shadow: 0 0 0 0.15rem rgba(241, 196, 15, 0.25);
+  color: #fff;
+}
+
+/* ---------- LOGIN BUTTON ---------- */
+.login-btn {
+  background: linear-gradient(
+    135deg,
+    #f1c40f,
+    #ffd84d,
+    #d4ac0d
+  );
+  border: none;
+  color: #000;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 10px 20px rgba(241, 196, 15, 0.35);
+  color: #000;
+}
+
+/* ---------- LINKS ---------- */
+.register-links {
+  color: #cfcfcf;
+  font-size: 14px;
+}
+
+.link-text {
+  color: #ffd84d;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.link-text:hover {
+  color: #f1c40f;
+  text-decoration: underline;
+}

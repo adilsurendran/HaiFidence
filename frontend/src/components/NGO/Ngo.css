@@ -1,0 +1,67 @@
+.ngo-container {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #000, #111);
+}
+
+.ngo-sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #000, #1a1a1a);
+  padding: 25px 20px;
+  color: #f1c40f;
+}
+
+.ngo-logo {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #f1c40f, #ffd84d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ngo-sidebar nav a {
+  display: block;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  color: #ccc;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.ngo-sidebar nav a:hover,
+.ngo-sidebar nav a.active {
+  background: linear-gradient(135deg, #f1c40f, #d4ac0d);
+  color: #000;
+}
+
+.ngo-content {
+  flex: 1;
+  padding: 30px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  color: #fff;
+}
+
+.page-title {
+  color: #f1c40f;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.count {
+  color: #ffd84d;
+  font-weight: 700;
+}
