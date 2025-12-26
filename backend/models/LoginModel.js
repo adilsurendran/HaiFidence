@@ -16,6 +16,11 @@ const loginSchema = new mongoose.Schema({
       type: String,
       required: true,
       enum: ["admin", "ngo", "donor", "patient"]
+    },
+    status:{
+      type: String,
+      enum:["approved", "blocked"],
+      default:"approved"
     }
 },
   { timestamps: true })

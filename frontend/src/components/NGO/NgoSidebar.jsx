@@ -8,6 +8,7 @@ export default function NgoSidebar() {
 
       <nav>
         <NavLink to="/ngo" end>Dashboard</NavLink>
+        <NavLink to="/ngo/posts">View Posts</NavLink>
         <NavLink to="/ngo/appointments">Manage Appointments</NavLink>
         <NavLink to="/ngo/campaigns">Campaign Management</NavLink>
         <NavLink to="/ngo/reports">View Reports</NavLink>

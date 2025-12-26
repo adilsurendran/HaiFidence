@@ -36,7 +36,55 @@ export default function AdminSidebar() {
     View NGOs
   </NavLink>
   </li>
-  
+  <li className="nav-item">
+  <NavLink
+    to="/admin/patients"
+    className="nav-link text-white"
+  >
+    View Student
+  </NavLink>
+  </li>
+
+    <li className="nav-item">
+  <NavLink
+    to="/admin/donors"
+    className="nav-link text-white"
+  >
+    View Donors
+  </NavLink>
+  </li>
+      <li className="nav-item">
+  <NavLink
+    to="/admin/create/awareness"
+    className="nav-link text-white"
+  >
+    Create Awareness
+  </NavLink>
+  </li>
+      <li className="nav-item">
+  <NavLink
+    to="/admin/get/awareness"
+    className="nav-link text-white"
+  >
+    View Posts
+  </NavLink>
+  </li>
+      <li className="nav-item">
+  <NavLink
+    to="/admin/notifications"
+    className="nav-link text-white"
+  >
+    Notifications
+  </NavLink>
+  </li>
+      <li className="nav-item">
+  <NavLink
+    to="/"
+    className="nav-link text-white bg-danger"
+  >
+    Logout
+  </NavLink>
+  </li>
       </ul>
     </div>
   );
